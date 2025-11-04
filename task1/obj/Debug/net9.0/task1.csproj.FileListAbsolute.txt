@@ -1,0 +1,14 @@
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.AssemblyInfoInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.AssemblyInfo.cs
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\bin\Debug\net9.0\task1.exe
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\bin\Debug\net9.0\task1.deps.json
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\bin\Debug\net9.0\task1.runtimeconfig.json
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\bin\Debug\net9.0\task1.dll
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\bin\Debug\net9.0\task1.pdb
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.dll
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\refint\task1.dll
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.pdb
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\task1.genruntimeconfig.cache
+C:\Users\Dell\OneDrive\Desktop\Year-3\Aplication Devlopment\Wk2_workshop\task1\obj\Debug\net9.0\ref\task1.dll
